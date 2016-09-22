@@ -1,0 +1,2 @@
+# Q's JS Toolkit
+An experiment for writing better javascript. My goal is to make programming websites easier, more readable, and faster than with jQuery, while simultaneously allowing for extendability and not overriding any existing tools. At the time of starting this project, I have only had 4 years of experience teaching myself, so feel free to correct me on anything.
