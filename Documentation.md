@@ -58,8 +58,8 @@ Hopefully none of these should get in the way of programming normally; they all 
   - `func`: a function, called with the current property of this object as its first parameter, `this` as its second, and the key for the current property as the third (`func(this[keys[i]], this, keys[i])`)
 
 * `String.prototype.containsAny(find, [begin])`  
-  Returns a boolean value indicating if this string has any of the characters in `find`, starting at `begin`
-  - `find`: a string containing characters to search for or an array containing characters to search for
+  Returns a boolean value indicating if this string has any of the characters or strings in `find`, starting at `begin`
+  - `find`: a string containing characters to search for or an array containing characters/strings to search for
   - `begin`: the index to start searching at
 
 * `String.prototype.containsOnly(find, [begin])`  
