@@ -116,4 +116,8 @@ The `q` object is the most common way to access anything in the toolkit. It incl
 * `q.ref()`  
   Returns a different string every time, used for unique ids
 
-**Todo next: `q.limit` (and the rest, of course)**
+* `q.limit(modifier, timeout, func)`  
+  Returns an event handler function, to be registered to an event, which uses the input functions to limit the frequency that `func` is called.
+  - `modifier`: a function which has access to the current and previous arguments, and returns a potentially modified version, which will become the current arguments (`function(newargs, oldargs)`)
+  - `timeout`: a function which sets a timeout on the callback supplied as the first and only argument; the timeout could be `setTimeout`, `requestAnimationFrame`, or any other callback function (`function(callback)`)
+  - `func`: the function that will be called at a rate determined by `timeout` and with arguments modified by `modifier`. 
