@@ -1,4 +1,4 @@
-There are several globals, `qsettings`, `qPromise`, `qevent`, `q`, `qc`, `qelement`, and `qlist`. Each one holds a lot of functionality, and are as shown below. In addition, there are some additions to built-in objects, which I will cover first.
+There are several globals, `qsettings`, `qPromise`, `qevent`, `q`, `qc`, `qelement`, `qlist`, and `qnet`. Each one holds a lot of functionality, and are as shown below. In addition, there are some additions to built-in objects, which I will cover first.
 
 ## Additions to built-in types
 Hopefully none of these should get in the way of programming normally; they all exist to make code easier to understand or to provide functionality that isn't provided by the browser.
